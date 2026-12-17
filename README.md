@@ -1,1 +1,1 @@
-![Banner](Banner_GitHub_Gabriel_Falcone.png)## Olá! Sou o Gabriel.Sou graduando em Engenharia de Software pela FIAP, com ênfase em DevSecOps, e quero construir minha carreira em segurança da informação. Aqui estão os projetos que desenvolvo para aprender na prática.
+![Banner](Banner_GitHub_Gabriel_Falcone.png) Olá! Sou o Gabriel. Estou graduando em Engenharia de Software pela FIAP, com ênfase em DevSecOps, e quero construir minha carreira em segurança da informação. Aqui estão os projetos que desenvolvo para aprender na prática.
